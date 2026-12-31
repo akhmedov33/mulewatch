@@ -115,8 +115,8 @@ python, pandas, numpy, streamlit, plotly, networkx
 
 ## Links (to be filled in before submission)
 
-- GitHub repository: [not created yet - needs a public repo under github.com/akhmedov33]
-- Demo video: [not uploaded yet - demo.mp4 needs to go on YouTube or another public video host]
+- GitHub repository: https://github.com/akhmedov33/mulewatch
+- Demo video: https://youtu.be/v-1H50KO46c
 - Live demo (optional): [not deployed - free option: Streamlit Community Cloud connected to the public repo]
 
 ## Disclosure of third-party components and AI assistance
