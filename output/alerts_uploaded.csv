@@ -1,0 +1,42 @@
+account_id,risk_score,risk_level,reason_codes,reasons,sig_rapid_passthrough,sig_fan_in,sig_fan_out,sig_structuring,sig_velocity_burst,sig_new_device_foreign_ip,sig_shared_device,sig_night_activity,in_count,out_count,in_amount,out_amount,passthrough_events,median_dwell_hours,max_unique_senders_48h,max_unique_receivers_24h,near_threshold_count,max_tx_1h,max_accounts_per_device,sig_linked_to_mule
+A0027,97.9,high,new_device_foreign_ip; fan_out; velocity_burst,Outgoing burst from a never-seen device and a foreign IP country | Money split out to many different receivers in a short window (splitter) | Sudden burst of transactions far above the account's normal pace,0.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0,18,0.0,6273.13,0,,0,9,0,7,1,0.0
+A0401,96.9,high,new_device_foreign_ip; fan_out; velocity_burst; night_activity,Outgoing burst from a never-seen device and a foreign IP country | Money split out to many different receivers in a short window (splitter) | Sudden burst of transactions far above the account's normal pace | Unusually high share of activity between 00:00 and 05:00,0.0,0.0,0.75,0.0,1.0,1.0,0.0,1.0,0,15,0.0,7271.71,0,,0,7,0,7,1,0.0
+A0099,95.7,high,new_device_foreign_ip; fan_out; velocity_burst,Outgoing burst from a never-seen device and a foreign IP country | Money split out to many different receivers in a short window (splitter) | Sudden burst of transactions far above the account's normal pace,0.0,0.0,0.75,0.0,0.75,1.0,0.0,0.0,0,22,0.0,7530.18,0,,0,7,2,6,1,0.0
+A0003,93.8,high,new_device_foreign_ip; fan_out; velocity_burst,Outgoing burst from a never-seen device and a foreign IP country | Money split out to many different receivers in a short window (splitter) | Sudden burst of transactions far above the account's normal pace,0.0,0.0,0.5,0.0,0.75,1.0,0.0,0.0,0,14,0.0,5760.1,0,,0,6,0,6,1,0.0
+A0076,87.8,high,structuring,Repeated outgoing transfers just below the reporting threshold,0.0,0.0,0.25,1.0,0.0,0.0,0.0,0.0,0,28,0.0,14351.4,0,,0,5,15,2,1,0.0
+A0507,85.5,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.24,5,13,11196.8,10556.65,5,2.12,1,1,0,1,1,0.0
+A0202,85.1,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.05,3,12,8213.46,7832.08,3,2.36,1,1,0,2,1,0.0
+A0502,85.1,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.06,3,8,6343.31,5719.32,3,1.3,2,1,0,2,1,0.0
+A0498,85.0,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5,18,12268.82,11467.39,5,1.0,2,1,0,2,1,0.0
+A0425,85.0,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,14,8074.36,7314.22,3,1.66,2,1,0,2,1,0.0
+A0540,85.0,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,11,7067.32,6647.14,3,2.67,1,1,0,2,1,0.0
+A0433,85.0,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,11,7613.56,6901.61,3,2.09,1,1,0,1,1,0.0
+A0398,85.0,high,structuring,Repeated outgoing transfers just below the reporting threshold,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,25,0.0,10992.01,0,,0,2,11,2,1,0.0
+A0268,85.0,high,structuring,Repeated outgoing transfers just below the reporting threshold,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,21,0.0,10659.23,0,,0,2,11,1,1,0.0
+A0565,85.0,high,rapid_passthrough,Funds forwarded onward within hours of arriving (pass-through / mule behaviour),1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,10,5566.22,5262.46,3,1.71,1,1,0,1,1,0.0
+A0554,85.0,high,structuring,Repeated outgoing transfers just below the reporting threshold,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0,28,0.0,13527.04,0,,0,4,14,1,1,0.0
+A0267,83.4,high,fan_in,Many different senders paid this account in a short window (collector),0.2,1.0,0.0,0.0,0.0,0.0,0.0,0.0,13,15,7249.76,7013.73,1,5.93,13,1,0,2,1,0.0
+A0234,80.0,high,fan_in,Many different senders paid this account in a short window (collector),0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,12,9,7322.71,7086.87,0,,12,1,0,3,1,0.0
+A0199,80.0,high,fan_in,Many different senders paid this account in a short window (collector),0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,12,9,5685.35,5449.74,0,,12,1,0,3,1,0.0
+A0326,80.0,high,fan_in,Many different senders paid this account in a short window (collector),0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,10,0,708.33,0.0,0,,10,0,0,2,1,0.0
+A0374,80.0,high,fan_in,Many different senders paid this account in a short window (collector),0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,9,0,567.41,0.0,0,,9,0,0,2,1,0.0
+A0560,79.2,high,shared_device,Device shared with several other accounts (possible device farm),0.2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,7,15,10736.71,11150.92,1,4.81,4,1,1,2,4,0.0
+A0224,79.2,high,shared_device,Device shared with several other accounts (possible device farm),0.2,0.0,0.0,0.0,0.0,0.0,1.0,0.0,8,10,13764.46,6241.53,1,0.84,2,1,0,2,4,0.0
+A0504,77.8,high,fan_out,Money split out to many different receivers in a short window (splitter),0.0,0.0,1.0,0.0,0.25,0.0,0.0,0.0,1,17,10302.06,10411.61,0,,1,10,3,4,1,0.0
+A0256,77.8,high,fan_out,Money split out to many different receivers in a short window (splitter),0.0,0.0,1.0,0.0,0.25,0.0,0.0,0.0,1,23,11457.09,11558.75,0,,1,10,0,4,1,0.0
+A0447,77.7,high,fan_out; night_activity,Money split out to many different receivers in a short window (splitter) | Unusually high share of activity between 00:00 and 05:00,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.71,0,10,0.0,1758.08,0,,0,10,0,2,1,0.0
+A0225,77.1,high,fan_out; night_activity,Money split out to many different receivers in a short window (splitter) | Unusually high share of activity between 00:00 and 05:00,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.56,0,9,0.0,1645.22,0,,0,9,0,2,1,0.0
+A0407,75.9,high,fan_out,Money split out to many different receivers in a short window (splitter),0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.24,0,9,0.0,1705.8,0,,0,9,0,3,1,0.0
+A0332,75.0,high,shared_device,Device shared with several other accounts (possible device farm),0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,5,10,7202.12,7075.94,0,,2,1,0,1,4,0.0
+A0201,75.0,high,shared_device,Device shared with several other accounts (possible device farm),0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,3,13,6123.22,7381.18,0,,1,2,0,2,4,0.0
+A0480,75.0,high,shared_device,Device shared with several other accounts (possible device farm),0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1,15,2823.57,3111.56,0,,1,1,0,2,4,0.0
+A0015,75.0,high,fan_out,Money split out to many different receivers in a short window (splitter),0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0,9,0.0,1277.97,0,,0,9,0,2,1,0.0
+A0403,75.0,high,fan_out,Money split out to many different receivers in a short window (splitter),0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1,20,5222.0,5248.17,0,,1,9,0,2,1,0.0
+A0279,75.0,high,shared_device,Device shared with several other accounts (possible device farm),0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,3,12,5330.65,3649.59,0,,2,2,0,2,4,0.0
+A0154,75.0,high,shared_device,Device shared with several other accounts (possible device farm),0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,4,9,6769.92,1532.84,0,,3,1,0,2,4,0.0
+A0013,75.0,high,shared_device,Device shared with several other accounts (possible device farm),0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,3,13,5383.22,4315.99,0,,2,1,0,1,4,0.0
+A0056,73.8,high,shared_device; fan_out,Device shared with several other accounts (possible device farm) | Money split out to many different receivers in a short window (splitter),0.0,0.2,0.5,0.0,0.0,0.0,0.67,0.0,13,47,1068.66,3431.65,0,,5,6,0,2,3,0.0
+A0327,70.6,high,linked_to_mule,Received repeated large transfers from an account flagged for pass-through (possible cash-out endpoint),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.14,5,5,10279.71,82.25,0,,1,0,0,1,1,1.0
+A0543,70.0,high,linked_to_mule,Received repeated large transfers from an account flagged for pass-through (possible cash-out endpoint),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,10,6794.93,170.34,0,,1,0,0,2,1,1.0
+A0360,70.0,high,linked_to_mule,Received repeated large transfers from an account flagged for pass-through (possible cash-out endpoint),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,6,5056.4,183.92,0,,1,0,0,1,1,1.0
+A0166,70.0,high,linked_to_mule,Received repeated large transfers from an account flagged for pass-through (possible cash-out endpoint),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3,9,6438.78,257.61,0,,1,0,0,1,1,1.0

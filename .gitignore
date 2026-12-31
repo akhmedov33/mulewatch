@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Video and presentation build files
+video_raw/
+video_build/
+deck_preview/
+*.mp4
+*.webm
+*.mov
+# The finished demo is small (about 5 MB)
+!/demo.mp4
+
+# Logs, local settings and credentials
+*.log
+.env
+.env.*
+.streamlit/secrets.toml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
